@@ -29,12 +29,6 @@ WHERE name = 'Kavita';
 -- Kavita | Data Analytics | Pune
 ```
 
-## 🔥 My GitHub Streak
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=KavitaK-Analyst&theme=tokyonight" alt="GitHub streak">
-</p>
 
 ## 🤝 Connect With Me
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kavitakulkarni477@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Footer">
