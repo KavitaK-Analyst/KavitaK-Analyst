@@ -8,7 +8,11 @@
 
 ## 👩‍💻 About Me
 - 📊 Working on data analytics projects
+- 🗄️ Working with databases including PostgreSQL, MySQL, and SQL 
+- 📊 Strong skills in Excel, Power BI, SQL, and business data analysis
 - 💡 Passionate about turning data into useful insights
+- 🤖 Using AI-assisted development workflows for planning, coding, testing, review, and documentation
+- 📈 Combining development, analytics, marketing, and business knowledge to create practical digital solutions
 - 📍 Based in Pune, India
 
 ## 🧠 My Data Process
